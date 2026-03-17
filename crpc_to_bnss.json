@@ -1,0 +1,26 @@
+{
+  "154": {
+    "new_section": "173",
+    "new_act": "BNSS",
+    "old_title": "Information in cognizable cases",
+    "new_title": "Information in cognizable cases",
+    "changes": "Allows for e-FIR and Zero FIR (Crime can be reported at ANY police station irrespective of jurisdiction).",
+    "sc_precedent_applies": true
+  },
+  "161": {
+    "new_section": "180",
+    "new_act": "BNSS",
+    "old_title": "Examination of witnesses by police",
+    "new_title": "Examination of witnesses by police",
+    "changes": "Audio-video recording of search and seizure operations is now mandated. Video recording of victim's statement is preferred.",
+    "sc_precedent_applies": true
+  },
+  "438": {
+    "new_section": "482",
+    "new_act": "BNSS",
+    "old_title": "Direction for grant of bail to person apprehending arrest (Anticipatory Bail)",
+    "new_title": "Direction for grant of bail to person apprehending arrest",
+    "changes": "Broadly the same, but emphasizes faster processing.",
+    "sc_precedent_applies": true
+  }
+}

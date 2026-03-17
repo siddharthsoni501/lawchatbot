@@ -1,0 +1,34 @@
+{
+  "302": {
+    "new_section": "101",
+    "new_act": "BNS",
+    "old_title": "Punishment for murder",
+    "new_title": "Punishment for murder",
+    "changes": "Punishment now explicitly includes life imprisonment or death, and fine. Enhanced punishments for mob lynching (Section 103(2)).",
+    "sc_precedent_applies": true
+  },
+  "420": {
+    "new_section": "318",
+    "new_act": "BNS",
+    "old_title": "Cheating and dishonestly inducing delivery of property",
+    "new_title": "Cheating",
+    "changes": "Broader definition of cheating. Maximum punishment is up to 3 years, but for cheating with knowledge that wrongful loss may ensue to person whose interest offender is bound to protect, it is up to 5 years (Section 319).",
+    "sc_precedent_applies": true
+  },
+  "376": {
+    "new_section": "64",
+    "new_act": "BNS",
+    "old_title": "Punishment for rape",
+    "new_title": "Punishment for rape",
+    "changes": "Minimum punishment increased in certain cases. Section 64 covers general rape, Section 65 covers rape under 16 years, Section 66 covers rape under 12 years.",
+    "sc_precedent_applies": true
+  },
+  "124A": {
+    "new_section": "152",
+    "new_act": "BNS",
+    "old_title": "Sedition",
+    "new_title": "Act endangering sovereignty, unity and integrity of India",
+    "changes": "The word 'Sedition' is dropped. The new section focuses on acts endangering sovereignty, unity, and integrity of India. Punishment can be life imprisonment or up to 7 years.",
+    "sc_precedent_applies": false
+  }
+}

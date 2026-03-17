@@ -1,0 +1,18 @@
+{
+  "65B": {
+    "new_section": "63",
+    "new_act": "BSA",
+    "old_title": "Admissibility of electronic records",
+    "new_title": "Admissibility of electronic records",
+    "changes": "Electronic records (WhatsApp, server logs, metadata) are now primary evidence, not secondary. Strict hash/certification procedures under Section 63.",
+    "sc_precedent_applies": true
+  },
+  "27": {
+    "new_section": "23",
+    "new_act": "BSA",
+    "old_title": "How much of information received from accused may be proved",
+    "new_title": "Discovery of facts",
+    "changes": "No major changes, but video recording during discovery is encouraged.",
+    "sc_precedent_applies": true
+  }
+}
